@@ -16,6 +16,8 @@ An **engine core preview** extracted from EV-LOONG, SoloPup's browser racing gam
 - **Players:** [Open the browser game](https://evloong.crdc95k4nj.chatgpt.site/?lang=en). If you enjoy it, you can leave a like on the [Astra Games showcase](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji).
 - **Developers:** [Download the engine-core preview](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1) and [try the no-WebGL braking example or share a reproducible case](https://github.com/OakcoderX/evloong-engine-core/issues/1).
 
+[Engineering walkthrough: why the AI brakes before the bend](docs/engine-showcase.md).
+
 ## Run
 
 Node 22+ and Python 3:
