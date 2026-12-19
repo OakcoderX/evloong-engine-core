@@ -6,6 +6,8 @@
 
 ## 试玩和参与测试
 
+**电龙赛车**是可以直接玩的网页游戏；**电龙赛车引擎核心**是从游戏中拆出的 MIT 开源模块；**Astra Games** 是同一款游戏在 YC 的作品页。SoloPup 是开发者，[SoloPup Memory](https://github.com/OakcoderX/solopup-memory) 是另一个独立项目，不是赛车或引擎的依赖。
+
 - **玩家：** [打开网页版游戏](https://evloong.crdc95k4nj.chatgpt.site/)。玩得开心的话，欢迎去 [Astra Games 作品页](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji) 点个赞。
 - **开发者：** [下载引擎核心预览](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1)，[参加弯前刹车小样测试](https://github.com/OakcoderX/evloong-engine-core/issues/1)，不用 WebGL，也不用真实赛道数据。
 
