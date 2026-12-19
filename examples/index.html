@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EV-LOONG Engine Core · Braking preview</title>
+<style>
+:root{color-scheme:dark}body{margin:2rem auto;padding:0 1rem;max-width:46rem;font:18px/1.5 system-ui}svg{width:100%;background:#18232f;border-radius:8px}label{display:block}input{width:min(100%,26rem);vertical-align:middle}output{font-variant-numeric:tabular-nums}
+</style>
+<h1>Braking before the corner</h1>
+<p>The line shows the actual race AI's planned speed, not merely the speed limit at each point. Watch the cap fall before the first corner. This is a synthetic test strip, not a game circuit.</p>
+<label for="curve">Corner tightness <output id="number" for="curve"></output></label>
+<input id="curve" type="range" min="10" max="60" value="38">
+<svg viewBox="0 0 640 210" role="img" aria-labelledby="title">
+<title id="title">Planned speed along a synthetic circuit</title>
+<path d="M20 190H620M20 20V190" stroke="#758da0" fill="none"/>
+<rect x="289" y="20" width="28" height="170" fill="#d4474955"/>
+<path id="line" stroke="#7bdcbb" stroke-width="3" fill="none"/>
+</svg>
+<p id="readout" aria-live="polite"></p>
+<script type="module">
+import {buildSpeedEnvelope} from '../src/physics/speed-envelope.js'
+const input=document.querySelector('#curve'),path=document.querySelector('#line')
+function render(){
+ const curvature=Number(input.value)/1000
+ const road=Array.from({length:120},(_,i)=>({curve:i>=54&&i<=59?curvature:.003,grade:0}))
+ const plan=buildSpeedEnvelope(road,6)
+ path.setAttribute('d',Array.from(plan,(v,i)=>(i?'L':'M')+(20+600*i/119)+' '+(190-2.38*v)).join(' '))
+ document.querySelector('#number').value=curvature.toFixed(3)+' m⁻¹'
+ document.querySelector('#readout').textContent='First corner: '+Math.round(plan[54]*3.6)+' km/h · 60 m earlier: '+Math.round(plan[44]*3.6)+' km/h'
+}
+input.addEventListener('input',render);render()
+</script>
+</html>
