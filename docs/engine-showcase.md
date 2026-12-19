@@ -14,6 +14,42 @@ From the repository root, run `python3 -m http.server 8080 --bind 127.0.0.1` and
 
 These are game-model speed caps on synthetic data, not braking telemetry or guidance for real driving. The MIT preview includes this planner and other selected engine components, not the full steering/controller stack, the game, or its assets.
 
+## Reproduce a corner just after the start/finish line
+
+This synthetic track has one tight bend at sample 2. A car passing sample 119 is still 18 m before that bend. Does the cap begin dropping *before* the lap counter resets? Run this from the repository root using the published preview:
+
+```sh
+node --input-type=module <<'JS'
+import { buildSpeedEnvelope } from './src/physics/speed-envelope.js';
+const track = Array.from({ length: 120 }, (_, i) => ({
+  curve: i === 2 ? 0.038 : 0,
+  grade: 0,
+}));
+const caps = buildSpeedEnvelope(track, 6);
+const offset = 37;
+const rotated = track.slice(offset).concat(track.slice(0, offset));
+const rotatedCaps = buildSpeedEnvelope(rotated, 6);
+for (const i of [112, 119, 0, 2]) {
+  const metresToBend = ((122 - i) % 120) * 6;
+  console.log(i, metresToBend, Math.round(caps[i] * 3.6));
+}
+const maxDelta = Math.max(...Array.from(caps, (v, i) =>
+  Math.abs(v - rotatedCaps[(i + 120 - offset) % 120])));
+console.log('Maximum change after moving the lap seam:', maxDelta, 'm/s');
+JS
+```
+
+| Sample | Distance to bend | Game-model cap |
+| ---: | ---: | ---: |
+| 112 | 60 m | 132 km/h |
+| 119 | 18 m | 90 km/h |
+| 0 | 12 m | 83 km/h |
+| 2 | 0 m | 65 km/h |
+
+For this fixture, shifting the lap seam by 37 samples changed none of the 120 caps after aligning the indices. This checks that the cap is already falling before the line and that this particular fixture does not depend on where the lap starts. It does not test steering, the full opponent controller, or actual braking distance.
+
+中文：把弯放在起跑线后 12 米，车在过线之前就已经降速。将起跑线平移后对齐采样点，这个样例的 120 个限速值都不变。只验证开源限速算法，不代表整车实测。
+
 Got a small synthetic case where the cap behaves unexpectedly, such as a tight bend spanning the lap seam? [Share the shortest reproduction you can in issue #1](https://github.com/OakcoderX/evloong-engine-core/issues/1).
 
 [Play EV-LOONG](https://evloong.crdc95k4nj.chatgpt.site/?lang=en) · [Download the MIT engine-core preview](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1) · If you find the game interesting, [I’d love your support on YC’s Astra Games](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji).
