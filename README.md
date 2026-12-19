@@ -11,6 +11,8 @@ An **engine core preview** extracted from EV-LOONG, SoloPup's browser racing gam
 
 ## Try it or help test
 
+**EV-LOONG** is the playable game. **EV-LOONG Engine Core** is the MIT-licensed collection of reusable components extracted from it. **Astra Games** is the YC showcase for that same game. SoloPup is the maker; [SoloPup Memory](https://github.com/OakcoderX/solopup-memory) is a separate project, not part of the game or engine.
+
 - **Players:** [Open the browser game](https://evloong.crdc95k4nj.chatgpt.site/?lang=en). If you enjoy it, you can leave a like on the [Astra Games showcase](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji).
 - **Developers:** [Download the engine-core preview](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1) and [try the no-WebGL braking example or share a reproducible case](https://github.com/OakcoderX/evloong-engine-core/issues/1).
 
