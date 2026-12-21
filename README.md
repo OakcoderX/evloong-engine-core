@@ -11,7 +11,7 @@ An **engine core preview** extracted from EV-LOONG, SoloPup's browser racing gam
 
 ## Try it or help test
 
-**EV-LOONG** is the playable game. **EV-LOONG Engine Core** is the MIT-licensed collection of reusable components extracted from it. **Astra Games** is the YC showcase for that same game. SoloPup is the maker; [SoloPup Memory](https://github.com/OakcoderX/solopup-memory) is a separate project, not part of the game or engine.
+**EV-LOONG** is the playable game. **EV-LOONG Engine Core** is the source-available collection of reusable components extracted from it. **Astra Games** is the YC showcase for that same game. SoloPup is the maker; [SoloPup Memory](https://github.com/OakcoderX/solopup-memory) is a separate project, not part of the game or engine.
 
 - **Players:** [Open the browser game](https://evloong.crdc95k4nj.chatgpt.site/?lang=en). If you enjoy it, you can leave a like on the [Astra Games showcase](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji). Curious what worked or didn’t? [Tell us about your first run](https://github.com/OakcoderX/evloong-engine-core/issues/2).
 - **Developers:** [Download the engine-core preview](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1) and [try the no-WebGL braking example or share a reproducible case](https://github.com/OakcoderX/evloong-engine-core/issues/1).
@@ -35,4 +35,4 @@ Library entry: `src/index.js`. Physics units: metres, seconds, metres per second
 
 EV-LOONG build `1218-e2-rc71`, Engine API `2.0.0-rc.1`. Public-preview numbering here is separate. The simulation algorithms came from the actual game: car/tuning presets were removed from the four-wheel suspension, the braking planning pass was separated from the larger AI controller, and visual tyre spacing is passed in rather than looked up by vehicle name. Dry/wet rendering effects are still integration primitives. The full renderer, collision / driving loop and opponent controller remain tied to the game; do not assume that this preview reproduces the whole live game. The test suite validates CPU semantics and shader source transformation, not GPU rendering or mobile performance.
 
-Three.js is redistributed under its original MIT notice in `vendor/three/LICENSE`. The original engine code and documentation in this repository are available under the [MIT license](LICENSE). This does not license assets, names or materials in the separately hosted game or linked showcase.
+Three.js is redistributed under its original MIT notice in `vendor/three/LICENSE`. The first-party engine code and original documentation in this revision are available under [MITNC-1.0](LICENSE), a source-available license. [The existing v0.1.0-preview.1 release](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1) remains under its original MIT terms. This does not license assets, names or materials in the separately hosted game or linked showcase.

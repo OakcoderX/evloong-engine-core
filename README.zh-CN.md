@@ -6,7 +6,7 @@
 
 ## 试玩和参与测试
 
-**电龙赛车**是可以直接玩的网页游戏；**电龙赛车引擎核心**是从游戏中拆出的 MIT 开源模块；**Astra Games** 是同一款游戏在 YC 的作品页。SoloPup 是开发者，[SoloPup Memory](https://github.com/OakcoderX/solopup-memory) 是另一个独立项目，不是赛车或引擎的依赖。
+**电龙赛车**是可以直接玩的网页游戏；**电龙赛车引擎核心**是从游戏中拆出的 可查看源码的组件；**Astra Games** 是同一款游戏在 YC 的作品页。SoloPup 是开发者，[SoloPup Memory](https://github.com/OakcoderX/solopup-memory) 是另一个独立项目，不是赛车或引擎的依赖。
 
 - **玩家：** [打开网页版游戏](https://evloong.crdc95k4nj.chatgpt.site/)。玩得开心的话，欢迎去 [Astra Games 作品页](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji) 点个赞。也欢迎[聊聊第一次试玩的感受](https://github.com/OakcoderX/evloong-engine-core/issues/2)。
 - **开发者：** [下载引擎核心预览](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1)，[参加弯前刹车小样测试](https://github.com/OakcoderX/evloong-engine-core/issues/1)，不用 WebGL，也不用真实赛道数据。
@@ -15,4 +15,4 @@
 
 运行 `npm test` 检查核心算法。用 Python 3 运行 `python3 -m http.server 8080 --bind 127.0.0.1`，打开 [刹车预判小样](http://127.0.0.1:8080/examples/)，改变弯道曲率，可以看到赛车在入弯前就降速。这个示例不需要 WebGL。[试玩正式游戏](https://evloong.crdc95k4nj.chatgpt.site/?lang=en)需 WebGL。
 
-源自游戏构建 `1218-e2-rc71`。完整驾驶循环、碰撞、AI 控制器与赛道渲染仍依赖原游戏。本包未验证 GPU 编译与手机性能。Three.js 的原始 MIT 许可保留在 `vendor/three/LICENSE`；本仓库的自研引擎代码与文档按 [MIT 许可](LICENSE) 开放，不包括独立站点内的游戏素材、品牌或作品页内容。
+源自游戏构建 `1218-e2-rc71`。完整驾驶循环、碰撞、AI 控制器与赛道渲染仍依赖原游戏。本包未验证 GPU 编译与手机性能。Three.js 的原始 MIT 许可保留在 `vendor/three/LICENSE`；本修订中的自研引擎代码与原创文档采用 [MITNC-1.0](LICENSE)，不属于 OSI 定义的开源许可；已发布的 v0.1.0-preview.1 仍适用原 MIT 条款，不包括独立站点内的游戏素材、品牌或作品页内容。
