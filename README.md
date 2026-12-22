@@ -16,6 +16,8 @@ An **engine core preview** extracted from EV-LOONG, SoloPup's browser racing gam
 - **Players:** [Open the browser game](https://evloong.crdc95k4nj.chatgpt.site/?lang=en). If you enjoy it, you can leave a like on the [Astra Games showcase](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji). Curious what worked or didn’t? [Tell us about your first run](https://github.com/OakcoderX/evloong-engine-core/issues/2).
 - **Developers:** [Download the engine-core preview](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1) and [try the no-WebGL braking example or share a reproducible case](https://github.com/OakcoderX/evloong-engine-core/issues/1).
 
+**Also by SoloPup:** [EV Loong: Dongchuan Off-Road](https://astra-games.ycombinator.com/g/ev-loong-dongchuan-off-road-xy) is a separate game: a 6.89 km off-road course through Yunnan’s red-earth hills, with river crossings and changing weather. This repository documents the original circuit racer, not the Dongchuan game.
+
 [Engineering walkthrough: why the AI brakes before the bend](docs/engine-showcase.md).
 
 ## Run
