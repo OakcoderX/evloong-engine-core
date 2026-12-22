@@ -11,6 +11,8 @@
 - **玩家：** [打开网页版游戏](https://evloong.crdc95k4nj.chatgpt.site/)。玩得开心的话，欢迎去 [Astra Games 作品页](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji) 点个赞。也欢迎[聊聊第一次试玩的感受](https://github.com/OakcoderX/evloong-engine-core/issues/2)。
 - **开发者：** [下载引擎核心预览](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1)，[参加弯前刹车小样测试](https://github.com/OakcoderX/evloong-engine-core/issues/1)，不用 WebGL，也不用真实赛道数据。
 
+**同作者的新作：** [电龙·东川越野](https://astra-games.ycombinator.com/g/ev-loong-dongchuan-off-road-xy) 是另一款独立游戏。在云南红土丘陵的 6.89 公里越野赛道上过河、应对天气变化。本仓库介绍的是原版场地赛车，不是东川越野的源码。
+
 [工程小样：AI 为什么在进弯前就刹车](docs/engine-showcase.md)。
 
 运行 `npm test` 检查核心算法。用 Python 3 运行 `python3 -m http.server 8080 --bind 127.0.0.1`，打开 [刹车预判小样](http://127.0.0.1:8080/examples/)，改变弯道曲率，可以看到赛车在入弯前就降速。这个示例不需要 WebGL。[试玩正式游戏](https://evloong.crdc95k4nj.chatgpt.site/?lang=en)需 WebGL。
