@@ -11,7 +11,14 @@
 - **玩家：** [打开网页版游戏](https://evloong.crdc95k4nj.chatgpt.site/)。玩得开心的话，欢迎去 [Astra Games 作品页](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji) 点个赞。也欢迎[聊聊第一次试玩的感受](https://github.com/OakcoderX/evloong-engine-core/issues/2)。
 - **开发者：** [下载引擎核心预览](https://github.com/OakcoderX/evloong-engine-core/releases/tag/v0.1.0-preview.1)，[参加弯前刹车小样测试](https://github.com/OakcoderX/evloong-engine-core/issues/1)，不用 WebGL，也不用真实赛道数据。
 
-**同作者的新作：** [电龙·东川越野](https://astra-games.ycombinator.com/g/ev-loong-dongchuan-off-road-xy) 是另一款独立游戏。在云南红土丘陵的 6.89 公里越野赛道上过河、应对天气变化。本仓库介绍的是原版场地赛车，不是东川越野的源码。
+### SoloPup 的两款独立赛车游戏
+
+| 游戏 | 原始试玩入口 | 作者作品页与反馈 |
+| --- | --- | --- |
+| **电龙赛车**：七条赛道、赛事演播、拍照模式 | [试玩公路版](https://evloong.crdc95k4nj.chatgpt.site/?lang=en) | [Astra Games 与开发记录](https://astra-games.ycombinator.com/g/ev-loong-electric-racing-ji) · [首次试玩反馈](https://github.com/OakcoderX/evloong-engine-core/issues/2) |
+| **电龙·东川越野**：云南红土丘陵 6.89 公里路线、涉水与天气变化 | [试玩东川版](https://evloong-dongchuan.crdc95k4nj.chatgpt.site/?lang=en) | [Astra Games](https://astra-games.ycombinator.com/g/ev-loong-dongchuan-off-road-xy) · [首次试玩反馈](https://github.com/OakcoderX/evloong-engine-core/issues/5) |
+
+两款游戏均由人主导、通过 GPT-6.3 Astra/Codex 多轮开发迭代完成，不是一次提示词生成。[Awesome GPT-6.3 Astra 赛车分类](https://github.com/coolbat/awesome-gpt-6-3-astra#racing-terrain-and-strategy) 已收录两款作品，这是社区目录链接，不是独立性能或兼容认证。本仓库介绍的是原版场地赛车的部分组件，不是东川越野的源码。
 
 [工程小样：AI 为什么在进弯前就刹车](docs/engine-showcase.md)。
 
